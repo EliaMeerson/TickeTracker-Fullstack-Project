@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="20.0" style="-fx-background-color: #f2f6fa;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hit.client.controller.LoginController">
+    <padding><Insets bottom="40.0" left="40.0" right="40.0" top="40.0" /></padding>
+
+    <Label text="TickeTracker" textFill="#003580"><font><Font name="System Bold" size="36.0" /></font></Label>
+    <Label text="Find your next unforgettable concert" textFill="#666666"><font><Font size="16.0" /></font></Label>
+
+    <VBox maxWidth="350.0" spacing="15.0" style="-fx-background-color: white; -fx-padding: 30; -fx-background-radius: 10; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+
+        <HBox fx:id="nameFieldsBox" managed="false" spacing="10.0" visible="false">
+            <TextField fx:id="firstNameField" promptText="First Name" style="-fx-font-size: 14px; -fx-padding: 10;" HBox.hgrow="ALWAYS" />
+            <TextField fx:id="lastNameField" promptText="Last Name" style="-fx-font-size: 14px; -fx-padding: 10;" HBox.hgrow="ALWAYS" />
+        </HBox>
+
+        <TextField fx:id="emailField" promptText="Email Address" style="-fx-font-size: 14px; -fx-padding: 10;" />
+        <PasswordField fx:id="passwordField" promptText="Password" style="-fx-font-size: 14px; -fx-padding: 10;" />
+
+        <Label fx:id="errorLabel" alignment="CENTER" maxWidth="Infinity" textFill="RED" wrapText="true">
+            <font><Font name="System Bold" size="14.0" /></font>
+        </Label>
+
+        <Button fx:id="loginBtn" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleLogin" style="-fx-background-color: #0071c2; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-padding: 10; -fx-background-radius: 5; -fx-cursor: hand;" text="Login" />
+
+        <Button fx:id="registerBtn" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleRegister" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-padding: 10; -fx-background-radius: 5; -fx-cursor: hand;" text="Register" />
+
+        <Separator prefWidth="200.0" />
+        <Button maxWidth="Infinity" mnemonicParsing="false" onAction="#handleGuest" style="-fx-background-color: transparent; -fx-text-fill: #0071c2; -fx-font-size: 14px; -fx-border-color: #0071c2; -fx-border-radius: 5; -fx-padding: 10; -fx-cursor: hand;" text="Continue as Guest" />
+    </VBox>
+</VBox>

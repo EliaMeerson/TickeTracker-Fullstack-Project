@@ -1,0 +1,58 @@
+{
+  "countries": [
+    {
+      "name": "Israel",
+      "cities": ["Tel Aviv", "Jerusalem", "Haifa", "Beersheba", "Eilat", "Ashkelon"],
+      "routes": [
+        {"from": "Tel Aviv", "to": "Jerusalem", "distance": 60},
+        {"from": "Tel Aviv", "to": "Haifa", "distance": 90},
+        {"from": "Tel Aviv", "to": "Ashkelon", "distance": 50},
+        {"from": "Ashkelon", "to": "Beersheba", "distance": 60},
+        {"from": "Beersheba", "to": "Eilat", "distance": 240}
+      ]
+    },
+    {
+      "name": "Russia",
+      "cities": ["Moscow", "Saint Petersburg", "Novosibirsk", "Yekaterinburg", "Kazan", "Saratov"],
+      "routes": [
+        {"from": "Moscow", "to": "Saint Petersburg", "distance": 700},
+        {"from": "Moscow", "to": "Saratov", "distance": 850},
+        {"from": "Moscow", "to": "Kazan", "distance": 800},
+        {"from": "Kazan", "to": "Yekaterinburg", "distance": 1000},
+        {"from": "Yekaterinburg", "to": "Novosibirsk", "distance": 1600}
+      ]
+    },
+    {
+      "name": "Germany",
+      "cities": ["Berlin", "Munich", "Frankfurt", "Hamburg", "Cologne", "Stuttgart"],
+      "routes": [
+        {"from": "Berlin", "to": "Hamburg", "distance": 290},
+        {"from": "Berlin", "to": "Munich", "distance": 580},
+        {"from": "Frankfurt", "to": "Cologne", "distance": 190},
+        {"from": "Frankfurt", "to": "Stuttgart", "distance": 200}
+      ]
+    },
+    {
+      "name": "England",
+      "cities": ["London", "Manchester", "Birmingham", "Liverpool", "Leeds", "Bristol"],
+      "routes": [
+        {"from": "London", "to": "Birmingham", "distance": 160},
+        {"from": "London", "to": "Bristol", "distance": 190},
+        {"from": "Birmingham", "to": "Manchester", "distance": 140},
+        {"from": "Manchester", "to": "Liverpool", "distance": 55},
+        {"from": "Manchester", "to": "Leeds", "distance": 70}
+      ]
+    },
+    {
+      "name": "USA",
+      "cities": ["New York", "Los Angeles", "Chicago", "Houston", "Miami", "San Francisco"],
+      "routes": [
+        {"from": "New York", "to": "Chicago", "distance": 1280},
+        {"from": "New York", "to": "Miami", "distance": 2060},
+        {"from": "Chicago", "to": "Houston", "distance": 1740},
+        {"from": "Los Angeles", "to": "San Francisco", "distance": 610},
+        {"from": "Los Angeles", "to": "Houston", "distance": 2490}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" spacing="20.0" style="-fx-background-color: #f4f7f6; -fx-padding: 40;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hit.client.controller.AddConcertController">
+
+    <Label text="Add New Concert" textFill="#27ae60">
+        <font><Font name="System Bold" size="28.0" /></font>
+        <VBox.margin><Insets bottom="20.0" /></VBox.margin>
+    </Label>
+
+    <VBox spacing="15.0" maxWidth="500.0">
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+            <Label text="Concert Name:" prefWidth="130.0" textFill="#34495e"><font><Font name="System Bold" size="16.0" /></font></Label>
+            <TextField fx:id="nameField" style="-fx-font-size: 14px; -fx-padding: 10;" HBox.hgrow="ALWAYS" />
+        </HBox>
+
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+            <Label text="Country:" prefWidth="130.0" textFill="#34495e"><font><Font name="System Bold" size="16.0" /></font></Label>
+            <TextField fx:id="countryField" style="-fx-font-size: 14px; -fx-padding: 10;" HBox.hgrow="ALWAYS" />
+        </HBox>
+
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+            <Label text="City:" prefWidth="130.0" textFill="#34495e"><font><Font name="System Bold" size="16.0" /></font></Label>
+            <TextField fx:id="cityField" style="-fx-font-size: 14px; -fx-padding: 10;" HBox.hgrow="ALWAYS" />
+        </HBox>
+
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+            <Label text="Date:" prefWidth="130.0" textFill="#34495e"><font><Font name="System Bold" size="16.0" /></font></Label>
+            <TextField fx:id="dateField" promptText="YYYY-MM-DD" style="-fx-font-size: 14px; -fx-padding: 10;" HBox.hgrow="ALWAYS" />
+        </HBox>
+
+        <HBox alignment="CENTER_LEFT" spacing="15.0">
+            <Label text="Price ($):" prefWidth="130.0" textFill="#34495e"><font><Font name="System Bold" size="16.0" /></font></Label>
+            <TextField fx:id="priceField" style="-fx-font-size: 14px; -fx-padding: 10;" HBox.hgrow="ALWAYS" />
+        </HBox>
+    </VBox>
+
+    <Label fx:id="statusLabel" textFill="RED">
+        <font><Font name="System Bold" size="14.0" /></font>
+    </Label>
+
+    <Button mnemonicParsing="false" onAction="#handleAdd" prefWidth="250.0" prefHeight="45.0" style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-cursor: hand; -fx-background-radius: 5;" text="Create Concert" />
+</VBox>

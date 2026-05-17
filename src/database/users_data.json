@@ -1,0 +1,23 @@
+[
+  {
+    "email": "eliameerson@gmail.com",
+    "password": "qwerty123",
+    "firstName": "Elia",
+    "lastName": "Meerson",
+    "role": "ADMIN"
+  },
+  {
+    "email": "ariellemberberg@gmail.com",
+    "password": "qwerty1234",
+    "firstName": "Ariel",
+    "lastName": "Lemberberg",
+    "role": "USER"
+  },
+  {
+    "email": "arkadidi@gmail.com",
+    "password": "qwerty12345",
+    "firstName": "Arkadi",
+    "lastName": "Doktorovich",
+    "role": "USER"
+  }
+]
